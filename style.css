@@ -1,0 +1,21 @@
+.mandela-img {
+    width: 150px;
+    height: 150px;
+    margin: 10px;
+    cursor: pointer;
+    object-fit: cover;
+}
+
+#favorites {
+    min-height: 170px;
+    border: 2px dashed #ccc;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#actions {
+    margin-top: 20px;
+    background: #f9f9f9;
+    padding: 10px;
+}
